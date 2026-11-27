@@ -25,6 +25,7 @@ Explanation: s becomes "c" while t becomes "b".
 
 class Solution {
     public boolean backspaceCompare(String s, String t) {
+        // string builder approach
         StringBuilder new_s = new StringBuilder();
         StringBuilder new_t = new StringBuilder();
 
@@ -51,5 +52,27 @@ class Solution {
         }
 
         return new_s.toString().equals(new_t.toString());
+
+        // stack approach
+        Stack<Character> stack_s = new Stack<>();
+        Stack<Character> stack_t = new Stack<>();
+
+        for (char c : s.toCharArray()) {
+            if (c == '#') {
+                if (!stack_s.isEmpty()) stack_s.pop();
+            } else {
+                stack_s.push(c);
+            }
+        }
+
+        for (char c : t.toCharArray()) {
+            if (c == '#') {
+                if (!stack_t.isEmpty()) stack_t.pop();
+            } else {
+                stack_t.push(c);
+            }
+        }
+
+        return stack_s.equals(stack_t);
     }
 }
