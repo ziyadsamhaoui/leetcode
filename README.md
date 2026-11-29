@@ -17,9 +17,9 @@
 <!--START_STATS-->
 ## Statistics
 
-**Total Solved:** 28
+**Total Solved:** 29
 
-**Last Updated:** 2026-11-28
+**Last Updated:** 2026-11-29
 
 **Categories:** 19
 
@@ -38,7 +38,7 @@
 | Graphs | 0 |
 | Heap | 0 |
 | Backtracking | 0 |
-| Greedy | 0 |
+| Greedy | 1 |
 | Dynamic Programming | 1 |
 | Intervals | 0 |
 | Bit Manipulation | 1 |
