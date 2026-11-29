@@ -17,7 +17,7 @@
 <!--START_STATS-->
 ## Statistics
 
-**Total Solved:** 29
+**Total Solved:** 30
 
 **Last Updated:** 2026-11-29
 
@@ -35,10 +35,10 @@
 | Linked List | 4 |
 | Binary Search | 2 |
 | Trees | 5 |
-| Graphs | 0 |
+| Graphs | 2 |
 | Heap | 0 |
 | Backtracking | 0 |
-| Greedy | 1 |
+| Greedy | 0 |
 | Dynamic Programming | 1 |
 | Intervals | 0 |
 | Bit Manipulation | 1 |
