@@ -17,9 +17,9 @@
 <!--START_STATS-->
 ## Statistics
 
-**Total Solved:** 30
+**Total Solved:** 31
 
-**Last Updated:** 2026-11-29
+**Last Updated:** 2026-12-03
 
 **Categories:** 19
 
@@ -36,7 +36,7 @@
 | Binary Search | 2 |
 | Trees | 5 |
 | Graphs | 2 |
-| Heap | 0 |
+| Heap | 1 |
 | Backtracking | 0 |
 | Greedy | 0 |
 | Dynamic Programming | 1 |
