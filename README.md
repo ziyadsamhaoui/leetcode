@@ -17,15 +17,15 @@
 <!--START_STATS-->
 ## Statistics
 
-**Total Solved:** 31
+**Total Solved:** 32
 
-**Last Updated:** 2026-12-03
+**Last Updated:** 2026-12-05
 
 **Categories:** 19
 
 | Category | Solved |
 |----------|-------:|
-| Arrays | 7 |
+| Arrays | 8 |
 | Strings | 3 |
 | Hash Map | 3 |
 | Two Pointers | 0 |
